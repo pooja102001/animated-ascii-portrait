@@ -1,0 +1,6 @@
+# Keep personal photos and generated embedded portraits out of GitHub.
+my-portrait.js
+*.jpg
+*.jpeg
+*.png
+*.webp
